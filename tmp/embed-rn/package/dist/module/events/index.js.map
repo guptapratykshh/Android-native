@@ -1,0 +1,1 @@
+{"version":3,"names":["default","EventKeys","AgentEvent","AgentEventEmitter","validateEventKey","validateAnalyticsEvent"],"sourceRoot":"../../../src","sources":["events/index.ts"],"mappings":";;AAAA;AACA;AACA;AACA;;AAEA,SAASA,OAAO,QAAQ,kBAAe;AACvC,SAASC,SAAS,EAAEC,UAAU,QAAQ,kBAAe;AAOrD,SAASC,iBAAiB,QAAQ,0BAAuB;AACzD,SAASC,gBAAgB,EAAEC,sBAAsB,QAAQ,uBAAoB","ignoreList":[]}

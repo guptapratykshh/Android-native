@@ -1,0 +1,1 @@
+{"version":3,"file":"EmbedButton.d.ts","sourceRoot":"","sources":["../../../../../src/components/Embed/EmbedButton.tsx"],"names":[],"mappings":"AAAA;;;;GAIG;AAcH,OAAO,EAEL,KAAK,gBAAgB,EACtB,MAAM,6BAA6B,CAAC;AAgErC,MAAM,WAAW,gBAAgB;IAC/B,iFAAiF;IACjF,cAAc,CAAC,EAAE,gBAAgB,CAAC;CACnC;AAED;;;;;;;;GAQG;AACH,wBAAgB,WAAW,CAAC,EAAE,cAAc,EAAE,GAAE,gBAAqB,kDA0uBpE;AAED,eAAe,WAAW,CAAC"}
